@@ -1,0 +1,79 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+/* Corpo da página */
+body {
+    background-color: #121212; /* preto escuro */
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+/* Título */
+h1 {
+    color: #00aaff;
+    margin-bottom: 20px;
+    text-shadow: 1px 1px 3px #000000;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    width: 100%;
+    max-width: 400px;
+}
+
+/* Itens da lista */
+li {
+    background-color: #1a1a1a;
+    margin-bottom: 10px;
+    padding: 15px 20px;
+    border-left: 4px solid #00aaff;
+    border-radius: 8px;
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+/* Efeito hover nos itens */
+li:hover {
+    background-color: #222222;
+    transform: translateX(5px);
+}
+
+/* Links */
+a {
+    color: #00aaff;
+    text-decoration: none;
+    font-weight: bold;
+    position: relative;
+    padding-right: 25px; /* espaço para o ícone na direita */
+    padding-left: 0; /* remover padding anterior */
+    transition: color 0.2s;
+}
+
+/* Colocar ícone depois do link (direita) */
+a div contatos {
+    content: "";
+    position: absolute;
+    right: 0; /* ponta direita */
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    background-image: url('Instagram-Icon.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Efeito hover nos links */
+a:hover {
+    color: #00ffdd;
+    text-decoration: underline;
+}

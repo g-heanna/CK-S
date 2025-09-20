@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Proteção</title>
+  <link rel="stylesheet" href="styleCKProtection.css">
+</head>
+<body>
+  <h1>CK'S Protegidos</h1>
+  <p>Digite a senha para continuar:</p>
+
+  <input type="password" id="senha" placeholder="Digite a senha">
+  <button onclick="verificarSenha()">Entrar</button>
+
+  <script>
+    // Valor embaralhado em Base64 de "1357902468"
+    const chaveValida = "MTM1NzkwMjQ2OA==";
+
+    function verificarSenha() {
+      const entrada = document.getElementById("senha").value;
+
+      // Converte a entrada para Base64
+      const resultado = btoa(entrada);
+
+      if (resultado === chaveValida) {
+        window.location.href = "CK.html"; 
+      } else {
+        alert("Senha incorreta!");
+        window.location.href = "index.html";
+      }
+    }
+  </script>
+</body>
+</html>
